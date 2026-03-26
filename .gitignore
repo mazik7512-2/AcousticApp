@@ -1,0 +1,8 @@
+venv
+venv_new
+*.zip
+output
+.idea
+binary
+build
+dist
